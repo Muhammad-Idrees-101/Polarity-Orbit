@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Polarity Orbit</string>
+
+    <!-- Menu -->
+    <string name="menu_play">PLAY</string>
+    <string name="menu_leaderboard">LEADERBOARD</string>
+    <string name="menu_exit">EXIT</string>
+    <string name="menu_tagline">Match the pulse. Protect the core.</string>
+
+    <!-- Game -->
+    <string name="btn_pause">II</string>
+    <string name="pause_title">PAUSED</string>
+    <string name="pause_resume">RESUME</string>
+    <string name="pause_quit">QUIT</string>
+
+    <!-- Result -->
+    <string name="result_title">GAME OVER</string>
+    <string name="result_score">Score: %1$d</string>
+    <string name="result_level">Level reached: %1$d</string>
+    <string name="result_hint_name">Your tag (max 8 chars)</string>
+    <string name="result_save">SAVE SCORE</string>
+    <string name="result_menu">MENU</string>
+    <string name="default_tag">YOU</string>
+
+    <!-- Leaderboard -->
+    <string name="leaderboard_title">TOP SCORES</string>
+    <string name="leaderboard_empty">No scores yet. Go play!</string>
+    <string name="leaderboard_row">%1$s  -  %2$d  (Lv %3$d)</string>
+    <string name="btn_back">BACK</string>
+
+    <string name="result_new_entry">You made the Top 10!</string>
+    <string name="result_not_qualified">Not in the Top 10 this time. Try again!</string>
+    <string name="result_saved">Score saved!</string>
+    <string name="result_play_again">PLAY AGAIN</string>
+    <string name="lb_level">Lv %1$d</string>
+
+    <string name="menu_best">BEST  %1$d</string>
+</resources>

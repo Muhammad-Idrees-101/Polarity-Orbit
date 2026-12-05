@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <com.example.polarityorbit.MenuBackgroundView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="bottom|center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:paddingBottom="48dp">
+
+        <LinearLayout
+            android:id="@+id/titleBlock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <!-- POLARITY: neon tube jaisa, andar halka safed, bahar cyan glow -->
+            <TextView
+                android:id="@+id/tvTitleTop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="0.1"
+                android:paddingStart="4dp"
+                android:shadowColor="#CC00E5FF"
+                android:shadowDx="0"
+                android:shadowDy="0"
+                android:shadowRadius="30"
+                android:text="POLARITY"
+                android:textColor="#D6FCFF"
+                android:textSize="40sp" />
+
+            <!-- ORBIT: dono taraf patli glowing lines -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="2dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="#99FF2BD6" />
+
+                <TextView
+                    android:id="@+id/tvTitleBottom"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-black"
+                    android:letterSpacing="0.5"
+                    android:paddingStart="14dp"
+                    android:shadowColor="#CCFF2BD6"
+                    android:shadowDx="0"
+                    android:shadowDy="0"
+                    android:shadowRadius="30"
+                    android:text="ORBIT"
+                    android:textColor="#FFD9F8"
+                    android:textSize="28sp" />
+
+                <View
+                    android:layout_width="36dp"
+                    android:layout_height="2dp"
+                    android:layout_marginStart="10dp"
+                    android:background="#99FF2BD6" />
+            </LinearLayout>
+
+            <!-- Tagline: do rangon mein, polarity ki tarah -->
+            <TextView
+                android:id="@+id/tvTagline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:letterSpacing="0.3"
+                android:paddingStart="4dp"
+                android:text="MATCH THE PULSE"
+                android:textColor="#CC00E5FF"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTagline2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:letterSpacing="0.3"
+                android:paddingStart="4dp"
+                android:text="PROTECT THE CORE"
+                android:textColor="#CCFF2BD6"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvBest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:letterSpacing="0.2"
+            android:textColor="@color/text_dim"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/bg_btn_play"
+            android:letterSpacing="0.2"
+            android:stateListAnimator="@null"
+            android:text="@string/menu_play"
+            android:textAllCaps="false"
+            android:textColor="@color/bg_dark"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnLeaderboard"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_btn_cyan"
+            android:letterSpacing="0.2"
+            android:stateListAnimator="@null"
+            android:text="@string/menu_leaderboard"
+            android:textAllCaps="false"
+            android:textColor="@color/pulse_cyan"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="280dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_btn_dim"
+            android:letterSpacing="0.2"
+            android:stateListAnimator="@null"
+            android:text="@string/menu_exit"
+            android:textAllCaps="false"
+            android:textColor="@color/text_dim"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</FrameLayout>

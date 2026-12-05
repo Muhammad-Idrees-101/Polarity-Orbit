@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/result_title"
+            android:textColor="@color/hit_red"
+            android:textSize="36sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:textColor="@color/text_main"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/text_dim"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:textColor="@color/pulse_cyan"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="240dp"
+            android:layout_height="56dp"
+            android:backgroundTint="@color/pulse_cyan"
+            android:gravity="center"
+            android:hint="@string/result_hint_name"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="textCapCharacters|textNoSuggestions"
+            android:maxLength="8"
+            android:singleLine="true"
+            android:textColor="@color/text_main"
+            android:textColorHint="@color/text_dim" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="240dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/button_bg"
+            android:text="@string/result_save"
+            android:textColor="@color/pulse_cyan" />
+
+        <Button
+            android:id="@+id/btnLeaderboard"
+            android:layout_width="240dp"
+            android:layout_height="56dp"
+            android:backgroundTint="@color/button_bg"
+            android:text="@string/menu_leaderboard"
+            android:textColor="@color/pulse_magenta"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnPlayAgain"
+            android:layout_width="240dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/button_bg"
+            android:text="@string/result_play_again"
+            android:textColor="@color/text_main" />
+
+        <Button
+            android:id="@+id/btnMenu"
+            android:layout_width="240dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/button_bg"
+            android:text="@string/result_menu"
+            android:textColor="@color/text_dim" />
+
+    </LinearLayout>
+</ScrollView>
